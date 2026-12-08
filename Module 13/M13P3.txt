@@ -1,0 +1,10 @@
+John 0.250
+Jane 0.260
+Joe 0.270
+Klara 0.280
+Lorna 0.290
+Mike 0.200
+Cesar 0.210
+Leo 0.230
+Jerry 0.240
+Cindy 0.180
